@@ -1,13 +1,10 @@
 # 12/15/2026
 
-## Problems with the first draft
+## 3D Print Image
 
-### Stringing from the filament
-![Stringing issues](draft1StringingIssues.jpeg)
 
-Stringing issues potentially come from using filament that has been sitting out for far too long. This can be solved through drying the filament. Currently for this model the stringing has not affected anything other than extra material that is between the holes.
 
-### Innards
+## Internals
 
 Scavanged the innards of the Lamzu Thorn. Must weigh
 
@@ -18,3 +15,13 @@ The thorn pcb for the body is extremely long but this can be solved by detatchin
 ![Thorn side](ThornSide.jpeg)
 
 No current plan to use the side buttons which can be removed and chosen not to be attached.
+
+
+## Problems with the first draft
+
+### Stringing from the filament
+![Stringing issues](draft1StringingIssues.jpeg)
+
+Stringing issues potentially come from using filament that has been sitting out for far too long. This can be solved through drying the filament. Currently for this model the stringing has not affected anything other than extra material that is between the holes.
+
+
