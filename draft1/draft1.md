@@ -2,7 +2,21 @@
 
 ## 3D Print Image
 
+![Whole Body Shot](WholeBodyShot.PNG)
 
+The right clicker used a wall width of 1.1 mm which allowed for durable use and flexible clicks.
+
+Left clicker used a wall width of 1.5 mm which was durable but extremely rigid. 
+
+Found that there is probably no need for extremely thick walls or curved connectors as long as the model is removed carefully from the build plate.
+
+For next iteration need to consider the scroll wheel and switch so add around 5 mm of indent for both clickers and extend outwards.
+
+Button wall thickness of 2.5 mm might need to change later but is fine for now.
+
+Total print time: 2 hr 14 minutes
+
+Material use: 10.8 grams petg
 
 ## Internals
 
