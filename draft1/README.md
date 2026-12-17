@@ -38,4 +38,4 @@ No current plan to use the side buttons which can be removed and chosen not to b
 
 Stringing issues potentially come from using filament that has been sitting out for far too long. This can be solved through drying the filament. Currently for this model the stringing has not affected anything other than extra material that is between the holes.
 
-
+![Print Fail](PrintFail.jpeg)
